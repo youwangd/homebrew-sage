@@ -2,7 +2,7 @@ class Sage < Formula
   desc "⚡ Simple Agent Engine — Orchestrate AI coding agents from your terminal"
   homepage "https://github.com/youwangd/SageCLI"
   url "https://github.com/youwangd/SageCLI/archive/refs/heads/main.tar.gz"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   depends_on "jq"

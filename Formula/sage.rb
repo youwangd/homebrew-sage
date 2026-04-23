@@ -1,9 +1,9 @@
 class Sage < Formula
   desc "⚡ Simple Agent Engine — Orchestrate AI coding agents from your terminal"
   homepage "https://github.com/youwangd/SageCLI"
-  url "https://github.com/youwangd/SageCLI/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "85db1eaa01714a715d99b89cf61d3deb90e255d8c32fa0016a2ad9f1e12ec0bc"
-  version "1.3.0"
+  url "https://github.com/youwangd/SageCLI/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "e8269bfcd1c8ed721007204e3bbf60fac5897c17458f4f46b918b70bbd6b55d6"
+  version "1.4.0"
   license "MIT"
 
   depends_on "jq"
